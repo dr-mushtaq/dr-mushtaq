@@ -36,7 +36,8 @@
 | Saturday  | Advanced Computer Vision                   | 🟡 Pending | Kamran, Mushtaq                                |       |
 | Sunday    | NLP Basic                                  | 🟡 In Progress | Dr. Said                                        |       |
 | Sunday    | NLP with Attention Mechanisms              | ✅ Completed  | —                                               |       |
-| Sunday    | LLM                                        | 🟡 In Progress   | Mushtaq                                         |       |
+| Sunday    | LLM                                        | ✅ Completed   | Mushtaq                                         |       |
+| Sunday    | Chatbot in Python                                       | ✅ Completed   | Mushtaq                                         |       |
 
 
 ## 🔧 Tech Stack
