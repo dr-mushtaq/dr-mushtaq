@@ -37,7 +37,7 @@
 | Sunday    | NLP Basic                                  | 🟡 In Progress | Dr. Said                                        |       |
 | Sunday    | NLP with Attention Mechanisms              | ✅ Completed  | —                                               |       |
 | Sunday    | LLM                                        | ✅ Completed   | Mushtaq                                         |       |
-| Sunday    | Chatbot in Python                                       | ✅ Completed   | Mushtaq                                         |       |
+| Sunday    | Chatbot in Python                                       |🟡 In Progress  | Mushtaq                                         |       |
 
 
 ## 🔧 Tech Stack
